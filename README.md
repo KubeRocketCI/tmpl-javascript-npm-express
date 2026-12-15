@@ -6,13 +6,13 @@ It is a minimal HTTP service with one route, Vitest and Supertest tests, ESLint 
 
 ## Stack
 
-| Component | Version |
-|---|---|
-| Node.js | 26 (Dockerfile base `node:26.2.0-alpine3.23`) |
-| Express | 5 |
-| TypeScript | 6 |
-| Package manager | npm |
-| Tests | Vitest, Supertest, V8 coverage |
+| Component       | Version                                       |
+| --------------- | --------------------------------------------- |
+| Node.js         | 26 (Dockerfile base `node:26.2.0-alpine3.23`) |
+| Express         | 5                                             |
+| TypeScript      | 6                                             |
+| Package manager | npm                                           |
+| Tests           | Vitest, Supertest, V8 coverage                |
 
 ## Scripts
 
